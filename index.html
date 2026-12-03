@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1b">
+<title>Help My Dream PC ❤️</title>
+<style>
+:root{--bg:#090d1b;--panel:#121a30;--text:#f5f7ff;--muted:#aab4cf;--pink:#ff5d9e;--blue:#6b8cff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 5%,#25235b 0,transparent 30%),radial-gradient(circle at 5% 45%,#172b54 0,transparent 28%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{padding:20px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(9,13,27,.86);backdrop-filter:blur(14px);z-index:5}
+nav{display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:850;letter-spacing:.2px}.brand span{color:var(--pink)}.navlinks{display:flex;gap:20px;color:var(--muted);font-size:14px}
+.btn{display:inline-block;padding:12px 20px;border-radius:14px;font-weight:800;background:linear-gradient(100deg,var(--pink),#ff8c70);color:#180d20;border:0;cursor:pointer;box-shadow:0 10px 30px #ff5d9e30}
+.hero{padding:70px 0 55px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{display:inline-block;color:#ff9fc2;background:#ff5d9e18;border:1px solid #ff5d9e55;padding:6px 12px;border-radius:30px;font-size:13px;font-weight:700}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:18px 0}h1 span{background:linear-gradient(90deg,#ff77ae,#9daeff);background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:600px}.hero-art{min-height:330px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#1b2850,#11172c 65%);display:grid;place-items:center;position:relative;overflow:hidden}
+.pc{width:190px;height:230px;border:7px solid #3d4d79;border-radius:22px;background:linear-gradient(145deg,#17223e,#080d1a);box-shadow:0 0 55px #718cff55;position:relative}
+.pc:before{content:"";position:absolute;inset:18px;border-radius:50%;border:8px dashed #8c9cff;box-shadow:0 0 25px #8c9cff;animation:spin 18s linear infinite}
+.pc:after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#ff75b1;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 25px #ff75b1}
+.monitor{position:absolute;width:160px;height:105px;border:8px solid #7587c5;border-radius:12px;top:36px;left:calc(50% - 190px);background:linear-gradient(135deg,#263d70,#12172d)}
+.monitor:after{content:"";position:absolute;width:55px;height:9px;background:#7587c5;bottom:-22px;left:45px;border-radius:8px}
+.glow{position:absolute;width:230px;height:230px;background:#6b8cff30;filter:blur(50px);border-radius:50%}
+.art-label{position:absolute;bottom:18px;color:#cbd4ff;font-size:13px;letter-spacing:2px}
+section{padding:35px 0}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#151f39,#10172a);border:1px solid var(--line);border-radius:20px;padding:22px}.card h3{margin:8px 0}.card p{color:var(--muted);margin:0}.icon{font-size:30px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}.storybox{padding:28px;border-radius:22px;background:#121a30;border:1px solid var(--line)}.quote{font-size:20px;font-weight:700}
+.progress{height:12px;background:#29334f;border-radius:20px;overflow:hidden;margin:15px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--blue));border-radius:20px}
+.amount{font-size:34px;font-weight:900}.muted{color:var(--muted);font-size:14px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.build{min-height:160px;border-radius:18px;padding:18px;display:flex;align-items:end;font-weight:800;border:1px solid var(--line);background:radial-gradient(circle at 70% 30%,#657bca88,transparent 35%),linear-gradient(135deg,#202d52,#101629)}
+.notice{border:1px solid #f3c66b66;background:#f3c66b12;color:#f8dfaa;border-radius:16px;padding:16px;font-size:14px}
+footer{padding:35px 0 50px;color:var(--muted);border-top:1px solid var(--line);margin-top:30px;font-size:13px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:750px){.hero,.story{grid-template-columns:1fr}.hero{padding-top:45px}.grid,.gallery{grid-template-columns:1fr}.navlinks{display:none}.hero-art{min-height:280px}.monitor{left:calc(50% - 160px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="brand">HELP MY <span>DREAM PC</span> ❤️</div><div class="navlinks"><a href="#story">मेरी कहानी</a><a href="#dream">मेरा सपना</a><a href="#support">सहयोग</a></div><a class="btn" href="#support">Support the Dream</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div><span class="eyebrow">A DREAM • A CREATIVE JOURNEY</span><h1>एक सपना, एक PC,<br><span>नई शुरुआत।</span></h1>
+<p class="lead">मेरा सपना एक ऐसा कंप्यूटर बनाना है जिससे मैं वीडियो एडिटिंग सीख सकूँ, अपने creative ideas को हकीकत में बदल सकूँ और gaming का आनंद भी ले सकूँ।</p>
+<a class="btn" href="#story">मेरी कहानी पढ़ें ↓</a></div>
+<div class="hero-art"><div class="glow"></div><div class="monitor"></div><div class="pc"></div><div class="art-label">MY DREAM SETUP</div></div>
+</section>
+<section id="story"><h2 class="section-title">मेरी कहानी ❤️</h2><p class="sub">My story, my goal — मेरी अपनी आवाज़ में।</p>
+<div class="story"><div class="storybox"><div class="quote">“मुझे सिर्फ एक कंप्यूटर नहीं चाहिए; मैं सीखने और कुछ नया बनाने का मौका चाहता हूँ।”</div><p class="muted">मैं gaming और video editing में रुचि रखता हूँ। मैं editing, design और content creation की skills बेहतर करना चाहता हूँ। एक अच्छा PC इस सफर में मेरी मदद कर सकता है।</p></div>
+<div class="storybox"><h3>मेरा लक्ष्य</h3><p class="muted">धीरे-धीरे सीखना, नियमित अभ्यास करना और अपनी मेहनत से बेहतर content बनाना। जो भी सहयोग मिले, उसका उपयोग PC और उससे जुड़े ज़रूरी सामान के लिए किया जाएगा।</p><p class="muted"><b>नोट:</b> यहाँ अपनी असली जानकारी, वजह और खर्च का सही विवरण ही जोड़ें।</p></div></div>
+</section>
+<section id="dream"><h2 class="section-title">Dream PC Setup 💻</h2><p class="sub">ये inspiration cards हैं, खरीदे हुए सामान या असली setup की तस्वीरें नहीं।</p>
+<div class="gallery"><div class="build">🖥️ Gaming PC</div><div class="build">⌨️ Keyboard & Mouse</div><div class="build">🎧 Headset & Monitor</div></div>
+</section>
+<section><h2 class="section-title">फंड का लक्ष्य</h2><p class="sub">लक्ष्य और खर्च की जानकारी पारदर्शी रखें।</p>
+<div class="card"><div class="muted">उदाहरण के लिए रखा गया लक्ष्य</div><div class="amount">₹70,000</div><div class="progress"><div class="bar" id="bar"></div></div><div class="muted">Demo progress: ₹0 जमा • ₹70,000 लक्ष्य</div></div>
+</section>
+<section id="support"><h2 class="section-title">Support the Dream 🤝</h2><p class="sub">अगर आप मदद करना चाहें, तो पहले पूरी जानकारी पढ़ें। मदद करना पूरी तरह आपकी इच्छा पर निर्भर है।</p>
+<div class="card"><h3>Donation / सहयोग</h3><p class="muted">इस शुरुआती वेबसाइट में कोई असली payment चालू नहीं है। Google Pay, PhonePe, Paytm या UPI का नकली बटन नहीं बनाया गया है। भुगतान सुविधा तभी जोड़ें जब आप पात्र हों और किसी भरोसेमंद वयस्क की मदद से सुरक्षित, सत्यापित payment व्यवस्था तैयार हो।</p><br><div class="notice">🔒 सुरक्षा और भरोसा: किसी से OTP, UPI PIN, बैंक पासवर्ड या कार्ड की जानकारी कभी न माँगें। सार्वजनिक पेज पर घर का पता, फोन नंबर या निजी दस्तावेज़ न डालें।</div></div>
+</section>
+</main>
+<footer><div class="wrap">HELP MY DREAM PC ❤️ · एक सीखने और creative journey का प्रोजेक्ट।<br>यह पेज एक शुरुआती demo है; donation totals और payment status वास्तविक नहीं हैं।</div></footer>
+</body></html>
